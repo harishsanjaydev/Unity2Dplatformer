@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 564a84c72c970aca797a262ebd1477b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -13373198002242279
+    second: penitent-jumping-landing-dust-anim_0
+  - first:
+      213: -2629641993507725962
+    second: penitent-jumping-landing-dust-anim_1
+  - first:
+      213: 2180734583399734090
+    second: penitent-jumping-landing-dust-anim_2
+  - first:
+      213: 2721781009085017641
+    second: penitent-jumping-landing-dust-anim_3
+  - first:
+      213: 7177209522809129828
+    second: penitent-jumping-landing-dust-anim_4
+  - first:
+      213: 4819008056707089577
+    second: penitent-jumping-landing-dust-anim_5
+  - first:
+      213: -6691091676105835057
+    second: penitent-jumping-landing-dust-anim_6
+  - first:
+      213: 9035822683090430301
+    second: penitent-jumping-landing-dust-anim_7
+  - first:
+      213: -4935942635576116618
+    second: penitent-jumping-landing-dust-anim_8
+  - first:
+      213: 2371416052631695350
+    second: penitent-jumping-landing-dust-anim_9
+  - first:
+      213: -7458715701072791407
+    second: penitent-jumping-landing-dust-anim_10
+  - first:
+      213: -4362331765156543727
+    second: penitent-jumping-landing-dust-anim_11
+  - first:
+      213: 3774517410574042570
+    second: penitent-jumping-landing-dust-anim_12
+  - first:
+      213: 2918316214189220016
+    second: penitent-jumping-landing-dust-anim_13
+  - first:
+      213: -111612468590562618
+    second: penitent-jumping-landing-dust-anim_14
+  - first:
+      213: 7648809931442652067
+    second: penitent-jumping-landing-dust-anim_15
+  - first:
+      213: 55291342302158446
+    second: penitent-jumping-landing-dust-anim_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 89
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91db093b52d70dff0800000000000000
+      internalID: -13373198002242279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 92
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d95821a82a18bd0800000000000000
+      internalID: -2629641993507725962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_2
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 27
+        width: 97
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b53f0bc86834e10800000000000000
+      internalID: 2180734583399734090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_3
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 27
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92eaaea3865b5c520800000000000000
+      internalID: 2721781009085017641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 24
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46bc695d8029a9360800000000000000
+      internalID: 7177209522809129828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_5
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a485cd9b4e80e240800000000000000
+      internalID: 4819008056707089577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_6
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 24
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd732e42977423a0800000000000000
+      internalID: -6691091676105835057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_7
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 24
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59a50f3bd0b56d70800000000000000
+      internalID: 9035822683090430301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_8
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ab7ce1352008bb0800000000000000
+      internalID: -4935942635576116618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_9
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 27
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff65c7e556f8e020800000000000000
+      internalID: 2371416052631695350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_10
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 32
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1987dec76915d7890800000000000000
+      internalID: -7458715701072791407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 25
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11301794f52e573c0800000000000000
+      internalID: -4362331765156543727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_12
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 32
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac50bcf2697c16430800000000000000
+      internalID: 3774517410574042570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_13
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 24
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0e2098221ff7820800000000000000
+      internalID: 2918316214189220016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_14
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 24
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2b7291d09737ef0800000000000000
+      internalID: -111612468590562618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_15
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 31
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a38e168b18062a60800000000000000
+      internalID: 7648809931442652067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent-jumping-landing-dust-anim_16
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 28
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e1311de2f64c000800000000000000
+      internalID: 55291342302158446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      penitent-jumping-landing-dust-anim_0: -13373198002242279
+      penitent-jumping-landing-dust-anim_1: -2629641993507725962
+      penitent-jumping-landing-dust-anim_10: -7458715701072791407
+      penitent-jumping-landing-dust-anim_11: -4362331765156543727
+      penitent-jumping-landing-dust-anim_12: 3774517410574042570
+      penitent-jumping-landing-dust-anim_13: 2918316214189220016
+      penitent-jumping-landing-dust-anim_14: -111612468590562618
+      penitent-jumping-landing-dust-anim_15: 7648809931442652067
+      penitent-jumping-landing-dust-anim_16: 55291342302158446
+      penitent-jumping-landing-dust-anim_2: 2180734583399734090
+      penitent-jumping-landing-dust-anim_3: 2721781009085017641
+      penitent-jumping-landing-dust-anim_4: 7177209522809129828
+      penitent-jumping-landing-dust-anim_5: 4819008056707089577
+      penitent-jumping-landing-dust-anim_6: -6691091676105835057
+      penitent-jumping-landing-dust-anim_7: 9035822683090430301
+      penitent-jumping-landing-dust-anim_8: -4935942635576116618
+      penitent-jumping-landing-dust-anim_9: 2371416052631695350
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

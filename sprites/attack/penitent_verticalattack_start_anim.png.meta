@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 6107045ba45b3124e96b3880a772d707
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4953928159348047534
+    second: penitent_verticalattack_start_anim_0
+  - first:
+      213: -5124359352334916628
+    second: penitent_verticalattack_start_anim_1
+  - first:
+      213: -918696154787410020
+    second: penitent_verticalattack_start_anim_2
+  - first:
+      213: 2285792762675893152
+    second: penitent_verticalattack_start_anim_3
+  - first:
+      213: -8009111668153282595
+    second: penitent_verticalattack_start_anim_4
+  - first:
+      213: 5825172149164573689
+    second: penitent_verticalattack_start_anim_5
+  - first:
+      213: 8010789430880859439
+    second: penitent_verticalattack_start_anim_6
+  - first:
+      213: 1269457642288260973
+    second: penitent_verticalattack_start_anim_7
+  - first:
+      213: 2671037175176216433
+    second: penitent_verticalattack_start_anim_8
+  - first:
+      213: -7419800259425328806
+    second: penitent_verticalattack_start_anim_9
+  - first:
+      213: 1050132199040237008
+    second: penitent_verticalattack_start_anim_10
+  - first:
+      213: 7660721273033255793
+    second: penitent_verticalattack_start_anim_11
+  - first:
+      213: 8501709734669686486
+    second: penitent_verticalattack_start_anim_12
+  - first:
+      213: -6231685237362012631
+    second: penitent_verticalattack_start_anim_13
+  - first:
+      213: -7612208413873328673
+    second: penitent_verticalattack_start_anim_14
+  - first:
+      213: -8115632161595873756
+    second: penitent_verticalattack_start_anim_15
+  - first:
+      213: 5733079791911576643
+    second: penitent_verticalattack_start_anim_16
+  - first:
+      213: 3538253523212203678
+    second: penitent_verticalattack_start_anim_17
+  - first:
+      213: 5674593455795541910
+    second: penitent_verticalattack_start_anim_18
+  - first:
+      213: -4459539329687293796
+    second: penitent_verticalattack_start_anim_19
+  - first:
+      213: -524816330215136140
+    second: penitent_verticalattack_start_anim_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaebeb4f963efb440800000000000000
+      internalID: 4953928159348047534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 157
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce360aea15e92e8b0800000000000000
+      internalID: -5124359352334916628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 81
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f0165f6b22043f0800000000000000
+      internalID: -918696154787410020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_3
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 147
+        width: 38
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a394713864c8bf10800000000000000
+      internalID: 2285792762675893152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 74
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf89453f5be9d090800000000000000
+      internalID: -8009111668153282595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_5
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 68
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f30472e43b27d050800000000000000
+      internalID: 5825172149164573689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_6
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 81
+        width: 42
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f257b1e5b8a0c2f60800000000000000
+      internalID: 8010789430880859439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_7
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 81
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d672ff1fff40e9110800000000000000
+      internalID: 1269457642288260973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 57
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fbd38b82e611520800000000000000
+      internalID: 2671037175176216433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_9
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 65
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a512a90d9f2970990800000000000000
+      internalID: -7419800259425328806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_10
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 0
+        width: 40
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd3ef2dba1d29e00800000000000000
+      internalID: 1050132199040237008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_11
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 65
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bec6ad869505a60800000000000000
+      internalID: 7660721273033255793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_12
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 72
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6977ea5f32cf570800000000000000
+      internalID: 8501709734669686486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_13
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 0
+        width: 84
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ecdf22b4b9489a0800000000000000
+      internalID: -6231685237362012631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd27de57c00c5690800000000000000
+      internalID: -7612208413873328673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_15
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 32
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426a7582c8b7f5f80800000000000000
+      internalID: -8115632161595873756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_16
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3442cd112bdff8f40800000000000000
+      internalID: 5733079791911576643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_17
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 18
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96765835d66a1130800000000000000
+      internalID: 3538253523212203678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_18
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 12
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6971379cea430ce40800000000000000
+      internalID: 5674593455795541910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_19
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 15
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90fa187b988c12c0800000000000000
+      internalID: -4459539329687293796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_verticalattack_start_anim_20
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 17
+        width: 9
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474e339045a77b8f0800000000000000
+      internalID: -524816330215136140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      penitent_verticalattack_start_anim_0: 4953928159348047534
+      penitent_verticalattack_start_anim_1: -5124359352334916628
+      penitent_verticalattack_start_anim_10: 1050132199040237008
+      penitent_verticalattack_start_anim_11: 7660721273033255793
+      penitent_verticalattack_start_anim_12: 8501709734669686486
+      penitent_verticalattack_start_anim_13: -6231685237362012631
+      penitent_verticalattack_start_anim_14: -7612208413873328673
+      penitent_verticalattack_start_anim_15: -8115632161595873756
+      penitent_verticalattack_start_anim_16: 5733079791911576643
+      penitent_verticalattack_start_anim_17: 3538253523212203678
+      penitent_verticalattack_start_anim_18: 5674593455795541910
+      penitent_verticalattack_start_anim_19: -4459539329687293796
+      penitent_verticalattack_start_anim_2: -918696154787410020
+      penitent_verticalattack_start_anim_20: -524816330215136140
+      penitent_verticalattack_start_anim_3: 2285792762675893152
+      penitent_verticalattack_start_anim_4: -8009111668153282595
+      penitent_verticalattack_start_anim_5: 5825172149164573689
+      penitent_verticalattack_start_anim_6: 8010789430880859439
+      penitent_verticalattack_start_anim_7: 1269457642288260973
+      penitent_verticalattack_start_anim_8: 2671037175176216433
+      penitent_verticalattack_start_anim_9: -7419800259425328806
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

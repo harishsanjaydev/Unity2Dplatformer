@@ -1,0 +1,908 @@
+fileFormatVersion: 2
+guid: 7a129a8c51c3360afb32c04ab24c9426
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -189762706419053760
+    second: wallbeing_2_attack_anim_0
+  - first:
+      213: -3898150103925626526
+    second: wallbeing_2_attack_anim_1
+  - first:
+      213: -3754733069018149175
+    second: wallbeing_2_attack_anim_2
+  - first:
+      213: 6341484921257891193
+    second: wallbeing_2_attack_anim_3
+  - first:
+      213: 4551475118278626929
+    second: wallbeing_2_attack_anim_4
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 381
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfed61cbb975751759f4b6a1414b7292
+      internalID: -189762706419053760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 381
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fe6cc32f9e0ce8e0b5edb8a7236e2cb
+      internalID: -3898150103925626526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_2
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 381
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea135dcfd5045c4709fb6133e85deecf
+      internalID: -3754733069018149175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_3
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 381
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf3d3e9a539aa77f5b266117c7b8edbf
+      internalID: 6341484921257891193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_4
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 381
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cbd51c4e70e40e618223ccae89d943a
+      internalID: 4551475118278626929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_5
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 381
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd906146f28e28089a784db65140205
+      internalID: 816150238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_6
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 381
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdbf8e512a2fda965bbddc79ba215b5c
+      internalID: 160816180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_7
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 381
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef11d79f57dfe194a4a4086503c9450
+      internalID: 1553864598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_8
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 381
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ad87a1143a2c5f99a1ca8b267b6b3f
+      internalID: 1753377783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04821cf225e59ffc6ade95718c542115
+      internalID: -1032888835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 284e7b778ef29b2748ac75aa306e8a96
+      internalID: -1952613270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_11
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c83f1a9f13e8a168bd99e08ecbf202
+      internalID: 100526376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_12
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 125a38d119e59e671acfe66b8bedbfbe
+      internalID: 1725738428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_13
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b44c15be6621077dd917c361c7367032
+      internalID: 523515718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_14
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc881164d4145a11dbe64e4ee9de0ecf
+      internalID: -666419747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_15
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9157d7632b5f9ed04b1edbac0a96ac13
+      internalID: 665472789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_16
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3702cce27b34ceaf99d75b8c3622b9e
+      internalID: 320950349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_17
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8df25b517b9952a9d803b8fa6406077d
+      internalID: 1548385289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_18
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e570b696a995dd790d6ab25b7f08f7
+      internalID: 1223845390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_19
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 250
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7da22e2300f9bf3b8fb48221f9d1ca5
+      internalID: 1075548733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 896d3b1654b0a719680830696adc952c
+      internalID: -825871645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_21
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 364c1ad31b0c0cc7f9a7f46fdcda77af
+      internalID: 1688872070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_22
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ce6c9cdf87973bf81796e3a8aa7397
+      internalID: 1823799371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_23
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e0e678c1038afffa5ce3a889d499e4
+      internalID: -1531715929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_24
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 930b479bbdf52e705b1fd8b71568cfff
+      internalID: -916838265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_25
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe41513e1d39c16feb0dc02e06c09d9f
+      internalID: -1764025432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_26
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ddc022b65240b0ae99fbb425eb40351
+      internalID: -1806980826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_27
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69a0ac1ab0e4a4385b422c87be72a3fe
+      internalID: 1760997382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_28
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02e155e17f13ebfc9b54636abab2d089
+      internalID: 367541519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_29
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4928f1e292f30101f99ad14040a8cb5f
+      internalID: -1582883511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_30
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50db56727b72d16bab733af502a7e5e4
+      internalID: -50228325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_31
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7b69d448ccd6ab11a028fd54cedac0e
+      internalID: 862965088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wallbeing_2_attack_anim_32
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 119
+        width: 38
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 513f7cf69b22aa245abffced60225486
+      internalID: -1381591898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2960414c17762ea899022f73d71a482c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: True
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":38.0,"y":131.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      wallbeing_2_attack_anim_0: -189762706419053760
+      wallbeing_2_attack_anim_1: -3898150103925626526
+      wallbeing_2_attack_anim_10: -1952613270
+      wallbeing_2_attack_anim_11: 100526376
+      wallbeing_2_attack_anim_12: 1725738428
+      wallbeing_2_attack_anim_13: 523515718
+      wallbeing_2_attack_anim_14: -666419747
+      wallbeing_2_attack_anim_15: 665472789
+      wallbeing_2_attack_anim_16: 320950349
+      wallbeing_2_attack_anim_17: 1548385289
+      wallbeing_2_attack_anim_18: 1223845390
+      wallbeing_2_attack_anim_19: 1075548733
+      wallbeing_2_attack_anim_2: -3754733069018149175
+      wallbeing_2_attack_anim_20: -825871645
+      wallbeing_2_attack_anim_21: 1688872070
+      wallbeing_2_attack_anim_22: 1823799371
+      wallbeing_2_attack_anim_23: -1531715929
+      wallbeing_2_attack_anim_24: -916838265
+      wallbeing_2_attack_anim_25: -1764025432
+      wallbeing_2_attack_anim_26: -1806980826
+      wallbeing_2_attack_anim_27: 1760997382
+      wallbeing_2_attack_anim_28: 367541519
+      wallbeing_2_attack_anim_29: -1582883511
+      wallbeing_2_attack_anim_3: 6341484921257891193
+      wallbeing_2_attack_anim_30: -50228325
+      wallbeing_2_attack_anim_31: 862965088
+      wallbeing_2_attack_anim_32: -1381591898
+      wallbeing_2_attack_anim_4: 4551475118278626929
+      wallbeing_2_attack_anim_5: 816150238
+      wallbeing_2_attack_anim_6: 160816180
+      wallbeing_2_attack_anim_7: 1553864598
+      wallbeing_2_attack_anim_8: 1753377783
+      wallbeing_2_attack_anim_9: -1032888835
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

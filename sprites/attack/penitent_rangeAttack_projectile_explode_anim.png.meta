@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 41fbe133aa00fcc2682ad26d9c89d198
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6102999517982506954
+    second: penitent_rangeAttack_projectile_explode_anim_0
+  - first:
+      213: -8235378404620109227
+    second: penitent_rangeAttack_projectile_explode_anim_1
+  - first:
+      213: 1184031364920670930
+    second: penitent_rangeAttack_projectile_explode_anim_2
+  - first:
+      213: -8133877667543937726
+    second: penitent_rangeAttack_projectile_explode_anim_3
+  - first:
+      213: 691007128821244582
+    second: penitent_rangeAttack_projectile_explode_anim_4
+  - first:
+      213: 8301208096588260420
+    second: penitent_rangeAttack_projectile_explode_anim_5
+  - first:
+      213: 8539953278216636606
+    second: penitent_rangeAttack_projectile_explode_anim_6
+  - first:
+      213: -4570146200782204664
+    second: penitent_rangeAttack_projectile_explode_anim_7
+  - first:
+      213: 1432067092160637924
+    second: penitent_rangeAttack_projectile_explode_anim_8
+  - first:
+      213: 5660280387504759872
+    second: penitent_rangeAttack_projectile_explode_anim_9
+  - first:
+      213: -1129593728551390371
+    second: penitent_rangeAttack_projectile_explode_anim_10
+  - first:
+      213: -3079995494152920388
+    second: penitent_rangeAttack_projectile_explode_anim_11
+  - first:
+      213: -3297568791000368245
+    second: penitent_rangeAttack_projectile_explode_anim_12
+  - first:
+      213: 2677485560810057187
+    second: penitent_rangeAttack_projectile_explode_anim_13
+  - first:
+      213: 3262001789484978137
+    second: penitent_rangeAttack_projectile_explode_anim_14
+  - first:
+      213: -119913738653542314
+    second: penitent_rangeAttack_projectile_explode_anim_15
+  - first:
+      213: 5966318672908775501
+    second: penitent_rangeAttack_projectile_explode_anim_16
+  - first:
+      213: 2267829216839074856
+    second: penitent_rangeAttack_projectile_explode_anim_17
+  - first:
+      213: 4241957848808433882
+    second: penitent_rangeAttack_projectile_explode_anim_18
+  - first:
+      213: 4770301757354533000
+    second: penitent_rangeAttack_projectile_explode_anim_19
+  - first:
+      213: 2220697376682748878
+    second: penitent_rangeAttack_projectile_explode_anim_20
+  - first:
+      213: -5712902182928490822
+    second: penitent_rangeAttack_projectile_explode_anim_21
+  - first:
+      213: 4203346223184177324
+    second: penitent_rangeAttack_projectile_explode_anim_22
+  - first:
+      213: 2426504941453698328
+    second: penitent_rangeAttack_projectile_explode_anim_23
+  - first:
+      213: 6598125012753453984
+    second: penitent_rangeAttack_projectile_explode_anim_24
+  - first:
+      213: 288338660150687856
+    second: penitent_rangeAttack_projectile_explode_anim_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 165
+        width: 69
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf3abdf9b532b450800000000000000
+      internalID: 6102999517982506954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_1
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 149
+        width: 104
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55af1b159fe06bd80800000000000000
+      internalID: -8235378404620109227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_2
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 147
+        width: 104
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da740dc0468e6010800000000000000
+      internalID: 1184031364920670930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_3
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 147
+        width: 106
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d8f834b59ae1f80800000000000000
+      internalID: -8133877667543937726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_4
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 147
+        width: 104
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a227a29253f69900800000000000000
+      internalID: 691007128821244582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_5
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 163
+        width: 64
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4446dbb38c0d33370800000000000000
+      internalID: 8301208096588260420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_6
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 148
+        width: 91
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8098a8242048670800000000000000
+      internalID: 8539953278216636606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_7
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 148
+        width: 104
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80196ca7e349390c0800000000000000
+      internalID: -4570146200782204664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_8
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 148
+        width: 106
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebe2c2de69bfd310800000000000000
+      internalID: 1432067092160637924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_9
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 21
+        width: 104
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044e452e50b5d8e40800000000000000
+      internalID: 5660280387504759872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_10
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 35
+        width: 64
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d537f2d1d70e250f0800000000000000
+      internalID: -1129593728551390371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_11
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 21
+        width: 91
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb22635aa68a145d0800000000000000
+      internalID: -3079995494152920388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_12
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 59
+        width: 101
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b3206e7aeac32d0800000000000000
+      internalID: -3297568791000368245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_13
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 44
+        width: 103
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed225f7ee6582520800000000000000
+      internalID: 2677485560810057187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_14
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 91
+        width: 69
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfc0fe3855f44d20800000000000000
+      internalID: 3262001789484978137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_15
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 57
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658dddb071bf55ef0800000000000000
+      internalID: -119913738653542314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_16
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 21
+        width: 103
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40f18bd83f9cc250800000000000000
+      internalID: 5966318672908775501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_17
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 55
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82402f048a2f87f10800000000000000
+      internalID: 2267829216839074856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_18
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 53
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8286a40367eda30800000000000000
+      internalID: 4241957848808433882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_19
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 20
+        width: 98
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880e9869c24833240800000000000000
+      internalID: 4770301757354533000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_20
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 55
+        width: 47
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb21d29f7081de10800000000000000
+      internalID: 2220697376682748878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_21
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 50
+        width: 47
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe5efd9bb1b7b0b0800000000000000
+      internalID: -5712902182928490822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_22
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 21
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca86fd4ae19455a30800000000000000
+      internalID: 4203346223184177324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_23
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 47
+        width: 52
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815e319536daca120800000000000000
+      internalID: 2426504941453698328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_24
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 60
+        width: 55
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a31ac0adbf319b50800000000000000
+      internalID: 6598125012753453984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_projectile_explode_anim_25
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 20
+        width: 46
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0783b45db72600400800000000000000
+      internalID: 288338660150687856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      penitent_rangeAttack_projectile_explode_anim_0: 6102999517982506954
+      penitent_rangeAttack_projectile_explode_anim_1: -8235378404620109227
+      penitent_rangeAttack_projectile_explode_anim_10: -1129593728551390371
+      penitent_rangeAttack_projectile_explode_anim_11: -3079995494152920388
+      penitent_rangeAttack_projectile_explode_anim_12: -3297568791000368245
+      penitent_rangeAttack_projectile_explode_anim_13: 2677485560810057187
+      penitent_rangeAttack_projectile_explode_anim_14: 3262001789484978137
+      penitent_rangeAttack_projectile_explode_anim_15: -119913738653542314
+      penitent_rangeAttack_projectile_explode_anim_16: 5966318672908775501
+      penitent_rangeAttack_projectile_explode_anim_17: 2267829216839074856
+      penitent_rangeAttack_projectile_explode_anim_18: 4241957848808433882
+      penitent_rangeAttack_projectile_explode_anim_19: 4770301757354533000
+      penitent_rangeAttack_projectile_explode_anim_2: 1184031364920670930
+      penitent_rangeAttack_projectile_explode_anim_20: 2220697376682748878
+      penitent_rangeAttack_projectile_explode_anim_21: -5712902182928490822
+      penitent_rangeAttack_projectile_explode_anim_22: 4203346223184177324
+      penitent_rangeAttack_projectile_explode_anim_23: 2426504941453698328
+      penitent_rangeAttack_projectile_explode_anim_24: 6598125012753453984
+      penitent_rangeAttack_projectile_explode_anim_25: 288338660150687856
+      penitent_rangeAttack_projectile_explode_anim_3: -8133877667543937726
+      penitent_rangeAttack_projectile_explode_anim_4: 691007128821244582
+      penitent_rangeAttack_projectile_explode_anim_5: 8301208096588260420
+      penitent_rangeAttack_projectile_explode_anim_6: 8539953278216636606
+      penitent_rangeAttack_projectile_explode_anim_7: -4570146200782204664
+      penitent_rangeAttack_projectile_explode_anim_8: 1432067092160637924
+      penitent_rangeAttack_projectile_explode_anim_9: 5660280387504759872
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

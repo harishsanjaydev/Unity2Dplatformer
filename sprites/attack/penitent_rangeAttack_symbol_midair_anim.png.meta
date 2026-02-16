@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 6b7b17d832b7f0133b964e98225647d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6195467625590539918
+    second: penitent_rangeAttack_symbol_midair_anim_0
+  - first:
+      213: -3100980024144928432
+    second: penitent_rangeAttack_symbol_midair_anim_1
+  - first:
+      213: 2281937522518937063
+    second: penitent_rangeAttack_symbol_midair_anim_2
+  - first:
+      213: -7541268952977824600
+    second: penitent_rangeAttack_symbol_midair_anim_3
+  - first:
+      213: -7033762478191744180
+    second: penitent_rangeAttack_symbol_midair_anim_4
+  - first:
+      213: 7077651989799226458
+    second: penitent_rangeAttack_symbol_midair_anim_5
+  - first:
+      213: -3890409650566051047
+    second: penitent_rangeAttack_symbol_midair_anim_6
+  - first:
+      213: -5658578233696187315
+    second: penitent_rangeAttack_symbol_midair_anim_7
+  - first:
+      213: 2100998595018469461
+    second: penitent_rangeAttack_symbol_midair_anim_8
+  - first:
+      213: 3204101350408894272
+    second: penitent_rangeAttack_symbol_midair_anim_9
+  - first:
+      213: -3551281239414971818
+    second: penitent_rangeAttack_symbol_midair_anim_10
+  - first:
+      213: 8065143608546922524
+    second: penitent_rangeAttack_symbol_midair_anim_11
+  - first:
+      213: -8295244995660563389
+    second: penitent_rangeAttack_symbol_midair_anim_12
+  - first:
+      213: 5823677952511650851
+    second: penitent_rangeAttack_symbol_midair_anim_13
+  - first:
+      213: 472988780188403982
+    second: penitent_rangeAttack_symbol_midair_anim_14
+  - first:
+      213: -575869847426008020
+    second: penitent_rangeAttack_symbol_midair_anim_15
+  - first:
+      213: 1919408771139073539
+    second: penitent_rangeAttack_symbol_midair_anim_16
+  - first:
+      213: 1397669390101679444
+    second: penitent_rangeAttack_symbol_midair_anim_17
+  - first:
+      213: 7333679998453264767
+    second: penitent_rangeAttack_symbol_midair_anim_18
+  - first:
+      213: 4093588088693304421
+    second: penitent_rangeAttack_symbol_midair_anim_19
+  - first:
+      213: -681733418547402100
+    second: penitent_rangeAttack_symbol_midair_anim_20
+  - first:
+      213: 5116354292830687324
+    second: penitent_rangeAttack_symbol_midair_anim_21
+  - first:
+      213: -5018268804994323327
+    second: penitent_rangeAttack_symbol_midair_anim_22
+  - first:
+      213: -5514310048330039413
+    second: penitent_rangeAttack_symbol_midair_anim_23
+  - first:
+      213: 4388757529004817648
+    second: penitent_rangeAttack_symbol_midair_anim_24
+  - first:
+      213: -1415011034179248203
+    second: penitent_rangeAttack_symbol_midair_anim_25
+  - first:
+      213: -7744381925970984260
+    second: penitent_rangeAttack_symbol_midair_anim_26
+  - first:
+      213: 3302857294631249181
+    second: penitent_rangeAttack_symbol_midair_anim_27
+  - first:
+      213: 5108325970768289792
+    second: penitent_rangeAttack_symbol_midair_anim_28
+  - first:
+      213: -5738679419958965923
+    second: penitent_rangeAttack_symbol_midair_anim_29
+  - first:
+      213: 1622614697317309191
+    second: penitent_rangeAttack_symbol_midair_anim_30
+  - first:
+      213: -6844043010361803071
+    second: penitent_rangeAttack_symbol_midair_anim_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 386
+        width: 44
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2793e3ff407450aa0800000000000000
+      internalID: -6195467625590539918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_1
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 387
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0516245091b17f4d0800000000000000
+      internalID: -3100980024144928432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_2
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 395
+        width: 44
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed406526121baf10800000000000000
+      internalID: 2281937522518937063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_3
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 403
+        width: 45
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a42316b7d7085790800000000000000
+      internalID: -7541268952977824600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_4
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 405
+        width: 55
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4be8e4ea4e036e90800000000000000
+      internalID: -7033762478191744180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_5
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 406
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cc1d75cfed83260800000000000000
+      internalID: 7077651989799226458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_6
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 407
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b424bf80d720ac0800000000000000
+      internalID: -3890409650566051047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_7
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 408
+        width: 46
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c08cea311b871b0800000000000000
+      internalID: -5658578233696187315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_8
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 275
+        width: 64
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550bba1371f382d10800000000000000
+      internalID: 2100998595018469461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_9
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 344
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047b87fb331477c20800000000000000
+      internalID: 3204101350408894272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_10
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 275
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652692b378057bec0800000000000000
+      internalID: -3551281239414971818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_11
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 348
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1093f981652def60800000000000000
+      internalID: 8065143608546922524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_12
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 274
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34cb0d460ae51ec80800000000000000
+      internalID: -8295244995660563389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_13
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 271
+        width: 63
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c2bbd1e3cd1d050800000000000000
+      internalID: 5823677952511650851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_14
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 267
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0900e12ac4609600800000000000000
+      internalID: 472988780188403982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_15
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 264
+        width: 62
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c7053cc691208f0800000000000000
+      internalID: -575869847426008020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_16
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 263
+        width: 46
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306738e9b1c13aa10800000000000000
+      internalID: 1919408771139073539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_17
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 263
+        width: 48
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d8276b7e4856310800000000000000
+      internalID: 1397669390101679444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_18
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 137
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71b1346a1776c560800000000000000
+      internalID: 7333679998453264767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_19
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 143
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ca55b8da85fc830800000000000000
+      internalID: 4093588088693304421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_20
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 143
+        width: 52
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a28fb511ff986f0800000000000000
+      internalID: -681733418547402100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_21
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 189
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50d7392f11f00740800000000000000
+      internalID: 5116354292830687324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_22
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 184
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ca3ea1c178b5ab0800000000000000
+      internalID: -5018268804994323327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_23
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 180
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fbbe32a3c3973b0800000000000000
+      internalID: -5514310048330039413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_24
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 139
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc37a158bff7ec30800000000000000
+      internalID: 4388757529004817648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_25
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 174
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfdc7226fedc5ce0800000000000000
+      internalID: -1415011034179248203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_26
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 139
+        width: 83
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb24b897bad668490800000000000000
+      internalID: -7744381925970984260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_27
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 139
+        width: 87
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15ad4ec53b16dd20800000000000000
+      internalID: 3302857294631249181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_28
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 139
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000eb84c76b64e640800000000000000
+      internalID: 5108325970768289792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_29
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 144
+        width: 63
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59408de87d1c50b0800000000000000
+      internalID: -5738679419958965923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_30
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 177
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b1de0687fa48610800000000000000
+      internalID: 1622614697317309191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penitent_rangeAttack_symbol_midair_anim_31
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 17
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ceb3e3b4231501a0800000000000000
+      internalID: -6844043010361803071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      penitent_rangeAttack_symbol_midair_anim_0: -6195467625590539918
+      penitent_rangeAttack_symbol_midair_anim_1: -3100980024144928432
+      penitent_rangeAttack_symbol_midair_anim_10: -3551281239414971818
+      penitent_rangeAttack_symbol_midair_anim_11: 8065143608546922524
+      penitent_rangeAttack_symbol_midair_anim_12: -8295244995660563389
+      penitent_rangeAttack_symbol_midair_anim_13: 5823677952511650851
+      penitent_rangeAttack_symbol_midair_anim_14: 472988780188403982
+      penitent_rangeAttack_symbol_midair_anim_15: -575869847426008020
+      penitent_rangeAttack_symbol_midair_anim_16: 1919408771139073539
+      penitent_rangeAttack_symbol_midair_anim_17: 1397669390101679444
+      penitent_rangeAttack_symbol_midair_anim_18: 7333679998453264767
+      penitent_rangeAttack_symbol_midair_anim_19: 4093588088693304421
+      penitent_rangeAttack_symbol_midair_anim_2: 2281937522518937063
+      penitent_rangeAttack_symbol_midair_anim_20: -681733418547402100
+      penitent_rangeAttack_symbol_midair_anim_21: 5116354292830687324
+      penitent_rangeAttack_symbol_midair_anim_22: -5018268804994323327
+      penitent_rangeAttack_symbol_midair_anim_23: -5514310048330039413
+      penitent_rangeAttack_symbol_midair_anim_24: 4388757529004817648
+      penitent_rangeAttack_symbol_midair_anim_25: -1415011034179248203
+      penitent_rangeAttack_symbol_midair_anim_26: -7744381925970984260
+      penitent_rangeAttack_symbol_midair_anim_27: 3302857294631249181
+      penitent_rangeAttack_symbol_midair_anim_28: 5108325970768289792
+      penitent_rangeAttack_symbol_midair_anim_29: -5738679419958965923
+      penitent_rangeAttack_symbol_midair_anim_3: -7541268952977824600
+      penitent_rangeAttack_symbol_midair_anim_30: 1622614697317309191
+      penitent_rangeAttack_symbol_midair_anim_31: -6844043010361803071
+      penitent_rangeAttack_symbol_midair_anim_4: -7033762478191744180
+      penitent_rangeAttack_symbol_midair_anim_5: 7077651989799226458
+      penitent_rangeAttack_symbol_midair_anim_6: -3890409650566051047
+      penitent_rangeAttack_symbol_midair_anim_7: -5658578233696187315
+      penitent_rangeAttack_symbol_midair_anim_8: 2100998595018469461
+      penitent_rangeAttack_symbol_midair_anim_9: 3204101350408894272
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
