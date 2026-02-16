@@ -22,7 +22,7 @@ public class PlayerMovement : MonoBehaviour
         anim =GetComponent<Animator>();
       body=GetComponent<Rigidbody2D>();
       boxcollider =GetComponent<BoxCollider2D>();
-      Debug.Log("test");
+      
     }
 
     // Update is called once per frame
@@ -71,7 +71,7 @@ public class PlayerMovement : MonoBehaviour
         anim.SetBool("Wallclimbing",OnWall()&&!IsGrounded());
         
         
-        print(OnWall());
+        
     }
     private void Jump()
     {

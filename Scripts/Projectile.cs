@@ -29,13 +29,14 @@ public class Projectile : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        Debug.Log("Hit object: " + collision.name);
         Debug.Log("HIt");
         hit=true;
         boxcollider.enabled=false;
         anim.SetTrigger("Explode");
 
         if(collision.tag=="Enemy")
-            collision.GetComponent<Healthsystem>()?.TakeDamage(1);
+            collision.GetComponentInParent<Healthsystem>()?.TakeDamage(1);
 
     }
     public void SetDirections(float _Direction)

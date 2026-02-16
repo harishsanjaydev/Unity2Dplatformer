@@ -8,8 +8,15 @@ public class sManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
+        
+       source=GetComponent<AudioSource>();
+       if(instance==null){
         instance=this;
-       source=GetComponent<AudioSource>(); 
+       DontDestroyOnLoad(gameObject);}
+       else if (instance != null &&instance!=this)
+        {
+            Destroy(gameObject);
+        }
     }
     public void PlaySound(AudioClip _sound)
     {

@@ -29,6 +29,7 @@ public class Healthsystem : MonoBehaviour
     }
     public void TakeDamage(float _Damage)
     {
+        Debug.Log("Enemy took damage: " + _Damage);
         cHealth=Mathf.Clamp(cHealth-=_Damage,0,sHealth);
         if (cHealth > 0)
         {
@@ -51,14 +52,7 @@ public class Healthsystem : MonoBehaviour
 
     // Update is called once per frame
     void Update()
-    {
-        
-        if(Input.GetKeyDown(KeyCode.E))
-        {
-           TakeDamage(1); 
-        }
-        
-    }
+    {}
     public void AddHealth(float _value)
     {
         cHealth=Mathf.Clamp(cHealth+_value,0,sHealth);

@@ -180,7 +180,9 @@ MonoBehaviour:
   NOF: 0
   components:
   - {fileID: 0}
+  - {fileID: 0}
   deathsound: {fileID: 0}
+  hurtSound: {fileID: 0}
 --- !u!114 &2365093966120753546
 MonoBehaviour:
   m_ObjectHideFlags: 0

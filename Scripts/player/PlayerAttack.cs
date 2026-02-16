@@ -18,7 +18,7 @@ public class PlayerAttack : MonoBehaviour
     }
     void Update()
     {
-        if (Input.GetMouseButtonDown(0) && CoolDownTimer > AttackCooldown && movement.CanAttack())
+        if (Input.GetKeyDown(KeyCode.E) && CoolDownTimer > AttackCooldown && movement.CanAttack())
         {
             Attack();
         }
