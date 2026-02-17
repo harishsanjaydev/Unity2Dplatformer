@@ -14,6 +14,6 @@ public class LoadingManager : MonoBehaviour
     {
        if(Input.GetKeyDown(KeyCode.F))
        {Debug.Log("SceneChange");
-       SceneManager.LoadScene("SampleScene 1");}
+       SceneManager.LoadScene("Level");}
     }
 }

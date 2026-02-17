@@ -34,9 +34,13 @@ public class UIManager : MonoBehaviour
     }
 
     
-    public void Restart()
+    public void restart()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+    public void begin()
+    {
+        SceneManager.LoadScene("Level");
     }
 
     
@@ -67,6 +71,15 @@ public class UIManager : MonoBehaviour
             Time.timeScale = 0;
         else
             Time.timeScale = 1;
+    }
+    public void ChangeSound()
+    {
+        
+        sManager.instance.ChangeSound(0.2f);
+    }
+    public void MusicVolume()
+    {
+        sManager.instance.ChangeMusicVolume(0.2f);
     }
     
     #endregion

@@ -28,6 +28,7 @@ public class Firetrap : MonoBehaviour
         {
             if (!triggered)
                 StartCoroutine(ActivateFiretrap());
+                collision.GetComponent<Healthsystem>().TakeDamage(damage);
 
             if (active)
                 collision.GetComponent<Healthsystem>().TakeDamage(damage);
